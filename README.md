@@ -48,3 +48,16 @@ The interactive dashboard includes:
 
 ## Conclusion
 This project demonstrates practical data analytics skills by transforming raw e-commerce data into meaningful business insights and an interactive Power BI dashboard.
+
+
+## Installation & Setup
+
+### Requirements
+- Python 3.10 or later
+- DuckDB
+- Pandas
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
