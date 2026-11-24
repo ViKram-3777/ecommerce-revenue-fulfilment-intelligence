@@ -61,3 +61,32 @@ This project demonstrates practical data analytics skills by transforming raw e-
 
 ```bash
 pip install -r requirements.txt
+
+
+
+## Project Structure
+
+```text
+ecommerce-revenue-fulfilment-intelligence/
+│
+├── dashboard.png
+├── ecommerce_revenue_fulfilment_dashboard.pbix
+├── README.md
+├── requirements.txt
+│
+├── sql/
+│   ├── README.md
+│   └── analysis_queries.sql
+│
+├── python/
+│   ├── README.md
+│   └── data_analysis.py
+│
+└── outputs/
+    ├── monthly_performance.csv
+    ├── category_performance.csv
+    ├── delivery_performance.csv
+    └── delivery_review_summary.csv
+```
+
+**Note:** The DuckDB database is stored locally and excluded from GitHub.
