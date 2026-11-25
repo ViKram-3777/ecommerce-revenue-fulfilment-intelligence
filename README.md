@@ -90,3 +90,18 @@ ecommerce-revenue-fulfilment-intelligence/
 ```
 
 **Note:** The DuckDB database is stored locally and excluded from GitHub.
+
+
+## Dataset Source
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist.
+
+- Dataset provider: Olist
+- Source: Olist Brazilian E-Commerce Dataset on Kaggle
+- Coverage: Approximately 100K e-commerce orders from 2016–2018.
+
+The dataset includes customer, order, payment, product, seller, delivery, and review information.
+
+The original dataset is used for educational and portfolio analysis purposes.
+
+
