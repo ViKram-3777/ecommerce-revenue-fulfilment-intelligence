@@ -26,6 +26,9 @@ The project analyzes 100K+ orders to identify business trends and generate actio
 - Identified top-performing product categories based on merchandise value.
 
 ## Power BI Dashboard
+
+![E-Commerce Power BI Dashboard](dashboard.png)
+
 The interactive dashboard includes:
 
 1. **KPI Cards:** Merchandise Value, Delivered Orders, Items Sold, and Average Delivery Days.
