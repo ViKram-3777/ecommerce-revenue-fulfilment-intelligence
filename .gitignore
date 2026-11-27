@@ -1,0 +1,23 @@
+
+# Local database
+*.duckdb
+*.duckdb.wal
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Power BI temporary lock files
+*.pbix.lock
